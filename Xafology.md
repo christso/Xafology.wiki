@@ -1,3 +1,5 @@
+### About
+
 Xafology is a set of libraries which extend the capabilities of the DevExpress eXpressApp Framework.
 
 ### Version
