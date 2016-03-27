@@ -1,17 +1,20 @@
 ### Use Case
 
-Generate Excel files from XPO objects.
+Generate Excel document from .NET objects.
+Save Excel document that was generated into database.
 
 ### Demo Instructions
 
-Click on **Test** to create 2 test objects.
+When you first start the application, you will have 2 cash flow objects already created.
 
 <img src="./images/01_excelreportdemo_start.png" width="600px" />
 
-Click on **Init** to create the Excel file generators. Then click on **Create Report** to generate the files.
+Click **Init** to create 2 Report objects (for generating the Excel documents) which will appear in the screen immediately.
 
 <img src="./images/02_excelreportdemo_init.png" width="600px" />
 
-Open the file by clicking the link beside **Template File**.
+Click **Create Report**  to create an Excel document.
 
 <img src="./images/03_excelreportdemo_create_report.png" />
+
+Click on the hyperlink in the **Template File** field to open the document.
